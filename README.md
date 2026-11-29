@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,995 · **Forks**: 4,693 · **Open issues**: 16,753 · **Contributors**: 1,760
+- **Stars**: 12,994 · **Forks**: 4,690 · **Open issues**: 16,755 · **Contributors**: 1,760
 
 ## Totals (cumulative)
 
-- **Releases**: 708 · **Merged PRs**: 16286 · **Open PRs**: 485 · **Closed issues**: 14309 · **Open issues**: 2444 · **Commits**: 18413
+- **Releases**: 708 · **Merged PRs**: 16286 · **Open PRs**: 487 · **Closed issues**: 14309 · **Open issues**: 2446 · **Commits**: 18413
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 93 | 99 | 14 | 65 | 150 |
-| last60d | 2026-09-29 | 7 | 194 | 188 | 37 | 114 | 261 |
-| 90d | 2026-08-30 | 11 | 277 | 227 | 72 | 137 | 373 |
-| last180d | 2026-06-01 | 24 | 526 | 318 | 157 | 206 | 704 |
-| 360d | 2025-12-03 | 57 | 1333 | 436 | 353 | 350 | 1584 |
-| last720d | 2024-12-08 | 100 | 3147 | 483 | 1106 | 741 | 3767 |
+| 30d | 2026-10-30 | 3 | 90 | 100 | 14 | 67 | 115 |
+| last60d | 2026-09-30 | 7 | 189 | 189 | 35 | 114 | 237 |
+| 90d | 2026-08-31 | 11 | 273 | 227 | 70 | 139 | 343 |
+| last180d | 2026-06-02 | 24 | 524 | 319 | 157 | 208 | 664 |
+| 360d | 2025-12-04 | 57 | 1326 | 438 | 352 | 352 | 1540 |
+| last720d | 2024-12-09 | 100 | 3143 | 485 | 1081 | 741 | 3767 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for aws-cdk lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:53:44Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:11Z._
