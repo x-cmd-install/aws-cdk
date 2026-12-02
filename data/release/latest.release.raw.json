@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1517947475,
       "digest": "sha256:8703ccbcc8d9e6cb68f43b6aaa55b789758e16de7689c0eaf5ad4fe65ebdbd74",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-20T20:38:22Z",
       "updated_at": "2026-11-20T20:38:53Z",
       "browser_download_url": "https://github.com/aws/aws-cdk/releases/download/v2.278.0/aws-cdk-2.278.0.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:d642c76397ed2cbd7054206fbeb926b6af753666770009d928729887c9aa88dc",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-20T20:38:54Z",
       "updated_at": "2026-11-20T20:38:54Z",
       "browser_download_url": "https://github.com/aws/aws-cdk/releases/download/v2.278.0/aws-cdk-2.278.0.zip.sig"
