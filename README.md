@@ -14,13 +14,13 @@ x install aws-cdk
 
 ## Code insight
 
-Total: **30,843,367** lines of code across **26034** files in the top 5 languages.
+Total: **30,845,014** lines of code across **26048** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | JavaScript | 26,300,954 | 1,165,363 | 103,215 | 1924 |
-| Json | 3,600,399 | 0 | 75 | 16902 |
-| TypeScript | 905,912 | 254,252 | 138,521 | 6600 |
+| Json | 3,601,627 | 0 | 75 | 16913 |
+| TypeScript | 906,331 | 254,415 | 138,613 | 6603 |
 | Python | 30,212 | 3,271 | 7,096 | 501 |
 | Yaml | 2,146 | 29 | 137 | 107 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.279.0` (2026-12-11)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 13,005 · **Forks**: 4,707 · **Open issues**: 16,777 · **Contributors**: 1,770
+- **Stars**: 13,007 · **Forks**: 4,711 · **Open issues**: 16,781 · **Contributors**: 1,770
 
 ## Totals (cumulative)
 
-- **Releases**: 709 · **Merged PRs**: 16395 · **Open PRs**: 539 · **Closed issues**: 14324 · **Open issues**: 2453 · **Commits**: 18526
+- **Releases**: 709 · **Merged PRs**: 16398 · **Open PRs**: 548 · **Closed issues**: 14324 · **Open issues**: 2457 · **Commits**: 18529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 152 | 131 | 10 | 54 | 141 |
-| last60d | 2026-10-16 | 6 | 253 | 193 | 30 | 103 | 306 |
-| 90d | 2026-09-16 | 10 | 333 | 270 | 55 | 143 | 403 |
-| last180d | 2026-06-18 | 21 | 587 | 366 | 154 | 212 | 744 |
-| 360d | 2025-12-20 | 54 | 1344 | 490 | 341 | 356 | 1598 |
-| last720d | 2024-12-25 | 100 | 3153 | 539 | 1048 | 728 | 3765 |
+| 30d | 2026-11-16 | 2 | 152 | 130 | 9 | 55 | 144 |
+| last60d | 2026-10-17 | 6 | 256 | 203 | 30 | 107 | 309 |
+| 90d | 2026-09-17 | 10 | 333 | 280 | 54 | 145 | 406 |
+| last180d | 2026-06-19 | 21 | 588 | 374 | 152 | 215 | 747 |
+| 360d | 2025-12-21 | 54 | 1345 | 499 | 341 | 360 | 1601 |
+| last720d | 2024-12-26 | 100 | 3151 | 548 | 1047 | 731 | 3767 |
 
 ## Release assets
 
@@ -71,14 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [aws-cdk-2.279.0.zip](https://github.com/aws/aws-cdk/releases/download/v2.279.0/aws-cdk-2.279.0.zip) | 1.4 GiB | `other` |
 | [aws-cdk-2.279.0.zip.sig](https://github.com/aws/aws-cdk/releases/download/v2.279.0/aws-cdk-2.279.0.zip.sig) | 566 B | `other` |
-
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/aws-cdk). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.1150.0` | ✅ latest |
 
 ## Improve this data
 
@@ -89,4 +81,4 @@ Install metadata for aws-cdk lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:40:42Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:04:49Z._
