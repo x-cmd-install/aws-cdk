@@ -14,14 +14,14 @@ x install aws-cdk
 
 ## Code insight
 
-Total: **30,845,014** lines of code across **26048** files in the top 5 languages.
+Total: **30,846,295** lines of code across **26064** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 26,300,954 | 1,165,363 | 103,215 | 1924 |
-| Json | 3,601,627 | 0 | 75 | 16913 |
-| TypeScript | 906,331 | 254,415 | 138,613 | 6603 |
-| Python | 30,212 | 3,271 | 7,096 | 501 |
+| JavaScript | 26,301,644 | 1,165,569 | 103,296 | 1929 |
+| Json | 3,601,414 | 0 | 75 | 16921 |
+| TypeScript | 907,292 | 254,846 | 138,804 | 6607 |
+| Python | 30,150 | 3,266 | 7,068 | 500 |
 | Yaml | 2,146 | 29 | 137 | 107 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.279.0` (2026-12-11)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 13,007 · **Forks**: 4,711 · **Open issues**: 16,781 · **Contributors**: 1,770
+- **Stars**: 13,006 · **Forks**: 4,713 · **Open issues**: 16,783 · **Contributors**: 1,772
 
 ## Totals (cumulative)
 
-- **Releases**: 709 · **Merged PRs**: 16398 · **Open PRs**: 548 · **Closed issues**: 14324 · **Open issues**: 2457 · **Commits**: 18529
+- **Releases**: 709 · **Merged PRs**: 16417 · **Open PRs**: 552 · **Closed issues**: 14324 · **Open issues**: 2459 · **Commits**: 18548
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 152 | 130 | 9 | 55 | 144 |
-| last60d | 2026-10-17 | 6 | 256 | 203 | 30 | 107 | 309 |
-| 90d | 2026-09-17 | 10 | 333 | 280 | 54 | 145 | 406 |
-| last180d | 2026-06-19 | 21 | 588 | 374 | 152 | 215 | 747 |
-| 360d | 2025-12-21 | 54 | 1345 | 499 | 341 | 360 | 1601 |
-| last720d | 2024-12-26 | 100 | 3151 | 548 | 1047 | 731 | 3767 |
+| 30d | 2026-11-18 | 2 | 143 | 124 | 6 | 43 | 163 |
+| last60d | 2026-10-19 | 6 | 273 | 210 | 27 | 108 | 328 |
+| 90d | 2026-09-19 | 9 | 346 | 281 | 53 | 143 | 425 |
+| last180d | 2026-06-21 | 21 | 607 | 381 | 152 | 217 | 766 |
+| 360d | 2025-12-23 | 54 | 1355 | 504 | 338 | 362 | 1620 |
+| last720d | 2024-12-28 | 100 | 3157 | 552 | 1046 | 732 | 3764 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for aws-cdk lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:04:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:53Z._
