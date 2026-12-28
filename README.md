@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,004 · **Forks**: 4,723 · **Open issues**: 16,797 · **Contributors**: 1,776
+- **Stars**: 13,005 · **Forks**: 4,726 · **Open issues**: 16,799 · **Contributors**: 1,776
 
 ## Totals (cumulative)
 
-- **Releases**: 709 · **Merged PRs**: 16454 · **Open PRs**: 570 · **Closed issues**: 14335 · **Open issues**: 2462 · **Commits**: 18584
+- **Releases**: 709 · **Merged PRs**: 16454 · **Open PRs**: 574 · **Closed issues**: 14335 · **Open issues**: 2464 · **Commits**: 18584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 154 | 122 | 9 | 37 | 153 |
-| last60d | 2026-10-28 | 4 | 257 | 218 | 28 | 99 | 301 |
-| 90d | 2026-09-28 | 8 | 366 | 290 | 54 | 144 | 417 |
-| last180d | 2026-06-30 | 21 | 634 | 393 | 152 | 222 | 775 |
-| 360d | 2026-01-01 | 54 | 1363 | 520 | 340 | 364 | 1608 |
-| last720d | 2025-01-06 | 100 | 3156 | 570 | 1030 | 733 | 3768 |
+| 30d | 2026-11-28 | 1 | 154 | 125 | 9 | 37 | 153 |
+| last60d | 2026-10-29 | 4 | 254 | 213 | 26 | 100 | 301 |
+| 90d | 2026-09-29 | 8 | 358 | 294 | 52 | 146 | 417 |
+| last180d | 2026-07-01 | 21 | 633 | 395 | 150 | 223 | 775 |
+| 360d | 2026-01-02 | 54 | 1360 | 524 | 338 | 365 | 1608 |
+| last720d | 2025-01-07 | 100 | 3146 | 574 | 1023 | 732 | 3760 |
 
 ## Release assets
 
@@ -71,6 +71,14 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [aws-cdk-2.279.0.zip](https://github.com/aws/aws-cdk/releases/download/v2.279.0/aws-cdk-2.279.0.zip) | 1.4 GiB | `other` |
 | [aws-cdk-2.279.0.zip.sig](https://github.com/aws/aws-cdk/releases/download/v2.279.0/aws-cdk-2.279.0.zip.sig) | 566 B | `other` |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/aws-cdk). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.1152.0` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +89,4 @@ Install metadata for aws-cdk lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:39:51Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:11:51Z._
