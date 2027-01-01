@@ -26,7 +26,7 @@ Total: **40,340,245** lines of code across **26455** files in the top 5 language
 
 ## OpenSSF Scorecard
 
-Overall score: **5.9 / 10**
+Overall score: **5.8 / 10**
 
 Lowest-scoring checks:
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,029 · **Forks**: 4,736 · **Open issues**: 16,806 · **Contributors**: 1,778
+- **Stars**: 13,029 · **Forks**: 4,737 · **Open issues**: 16,808 · **Contributors**: 1,778
 
 ## Totals (cumulative)
 
-- **Releases**: 711 · **Merged PRs**: 16471 · **Open PRs**: 589 · **Closed issues**: 14338 · **Open issues**: 2468 · **Commits**: 18612
+- **Releases**: 711 · **Merged PRs**: 16471 · **Open PRs**: 591 · **Closed issues**: 14338 · **Open issues**: 2470 · **Commits**: 18612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 161 | 135 | 9 | 39 | 179 |
-| last60d | 2026-11-01 | 6 | 265 | 226 | 26 | 105 | 327 |
-| 90d | 2026-10-02 | 9 | 366 | 301 | 49 | 147 | 443 |
-| last180d | 2026-07-04 | 22 | 642 | 409 | 150 | 225 | 801 |
-| 360d | 2026-01-05 | 56 | 1368 | 538 | 339 | 368 | 1634 |
-| last720d | 2025-01-10 | 100 | 3139 | 589 | 1011 | 731 | 3758 |
+| 30d | 2026-12-02 | 3 | 158 | 134 | 9 | 39 | 179 |
+| last60d | 2026-11-02 | 6 | 262 | 228 | 25 | 107 | 327 |
+| 90d | 2026-10-03 | 9 | 366 | 303 | 49 | 148 | 443 |
+| last180d | 2026-07-05 | 22 | 642 | 410 | 150 | 227 | 801 |
+| 360d | 2026-01-06 | 56 | 1364 | 539 | 338 | 369 | 1634 |
+| last720d | 2025-01-11 | 100 | 3131 | 591 | 1010 | 733 | 3745 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for aws-cdk lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:33Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:47:01Z._
