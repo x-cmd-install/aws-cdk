@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1566126724,
       "digest": "sha256:8616b3482594add27bb18e43086546ba559de2400f07f31315311bad95246d74",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-30T14:05:14Z",
       "updated_at": "2026-12-30T14:06:23Z",
       "browser_download_url": "https://github.com/aws/aws-cdk/releases/download/v2.280.1/aws-cdk-2.280.1.zip"

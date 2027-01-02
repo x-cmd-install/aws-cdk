@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.280.1"
   latestRelease: "v2.280.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:40:05Z
+  collectedAt: 2027-01-02T05:56:47Z
 timeline:
   created: 2017-10-04
   lastCommit: 2026-12-30
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 13029
   watcher: 214
-  fork: 4737
+  fork: 4736
   release: 711
   contributor: 1778
-  pullRequest: 21555
+  pullRequest: 21560
   issue: 16808
 language:
   TypeScript: 43311356
@@ -39,53 +39,53 @@ language:
 totalBytes: 43988002
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
-    mergedPR: 158
-    openPR: 134
-    closedIssue: 9
-    openIssue: 39
+    mergedPR: 157
+    openPR: 135
+    closedIssue: 8
+    openIssue: 37
     commit: 179
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 6
-    mergedPR: 262
-    openPR: 228
-    closedIssue: 25
+    mergedPR: 258
+    openPR: 233
+    closedIssue: 24
     openIssue: 107
     commit: 327
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 9
-    mergedPR: 366
-    openPR: 303
+    mergedPR: 365
+    openPR: 304
     closedIssue: 49
     openIssue: 148
     commit: 443
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 22
-    mergedPR: 642
-    openPR: 410
-    closedIssue: 150
+    mergedPR: 641
+    openPR: 412
+    closedIssue: 148
     openIssue: 227
     commit: 801
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 56
-    mergedPR: 1364
-    openPR: 539
-    closedIssue: 338
-    openIssue: 369
+    mergedPR: 1358
+    openPR: 541
+    closedIssue: 336
+    openIssue: 368
     commit: 1634
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 3131
+    mergedPR: 3123
     openPR: 591
     closedIssue: 1010
     openIssue: 733
-    commit: 3745
+    commit: 3743
 total:
   release: 711
   mergedPR: 16471
@@ -95,7 +95,7 @@ total:
   commit: 18612
 ---
 path: /home/runner/.x-repo/github.com/aws/aws-cdk
-collectedAt: 2027-01-01T06:46:36Z
+collectedAt: 2027-01-02T06:04:18Z
 loc:
   JavaScript:
     code: 35854568
@@ -415,4 +415,4 @@ checks:
     reason: 'internal error: internal error: invalid Dockerfile'
     details: null
 ---
-{"id":504017877,"author":{"login":"aws-cdk-automation","id":43080478,"node_id":"MDQ6VXNlcjQzMDgwNDc4","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBk6Df84eCrPV","tag_name":"v2.280.1","target_commitish":"da3b94f36838db77dc7b5edd44a691c9a8d071bb","name":"v2.280.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T12:00:52Z","updated_at":"2026-12-30T14:06:24Z","published_at":"2026-12-30T14:05:11Z","assets":[{"id":972039004,"node_id":"RA_kwDOBk6Df8458CNc","name":"aws-cdk-2.280.1.zip","label":"","uploader":{"login":"aws-cdk-automation","id":43080478,"node_id":"MDQ6VXNlcjQzMDgwNDc4","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1566126724,"digest":"sha256:8616b3482594add27bb18e43086546ba559de2400f07f31315311bad95246d74","download_count":7,"created_at":"2026-12-30T14:05:14Z","updated_at":"2026-12-30T14:06:23Z"},{"id":972044294,"node_id":"RA_kwDOBk6Df8458DgG","name":"aws-cdk-2.280.1.zip.sig","label":"","uploader":{"login":"aws-cdk-automation","id":43080478,"node_id":"MDQ6VXNlcjQzMDgwNDc4","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":566,"digest":"sha256:02925cf61e61bae8425a3c4efdf54397ed59481b8401673fa81a24663df9e473","download_count":4,"created_at":"2026-12-30T14:06:24Z","updated_at":"2026-12-30T14:06:24Z"}],"body":"### Bug Fixes\n\n* code examples in `@aws-cdk/cfn-property-mixins` and `@aws-cdk/mixins-preview` are missing translations ([#40307](https://github.com/aws/aws-cdk/issues/40307)) ([b491c70](https://github.com/aws/aws-cdk/commit/b491c70a587551730d2d9e0030227475f83ea1ed))\n---\n## Alpha modules (2.280.1-alpha.0)\n### Bug Fixes\n\n* **mixins-preview:** code examples are missing translations ([#40307](https://github.com/aws/aws-cdk/issues/40307)) ([b491c70](https://github.com/aws/aws-cdk/commit/b491c70a587551730d2d9e0030227475f83ea1ed))"}
+{"id":504017877,"author":{"login":"aws-cdk-automation","id":43080478,"node_id":"MDQ6VXNlcjQzMDgwNDc4","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBk6Df84eCrPV","tag_name":"v2.280.1","target_commitish":"da3b94f36838db77dc7b5edd44a691c9a8d071bb","name":"v2.280.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T12:00:52Z","updated_at":"2026-12-30T14:06:24Z","published_at":"2026-12-30T14:05:11Z","assets":[{"id":972039004,"node_id":"RA_kwDOBk6Df8458CNc","name":"aws-cdk-2.280.1.zip","label":"","uploader":{"login":"aws-cdk-automation","id":43080478,"node_id":"MDQ6VXNlcjQzMDgwNDc4","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1566126724,"digest":"sha256:8616b3482594add27bb18e43086546ba559de2400f07f31315311bad95246d74","download_count":8,"created_at":"2026-12-30T14:05:14Z","updated_at":"2026-12-30T14:06:23Z"},{"id":972044294,"node_id":"RA_kwDOBk6Df8458DgG","name":"aws-cdk-2.280.1.zip.sig","label":"","uploader":{"login":"aws-cdk-automation","id":43080478,"node_id":"MDQ6VXNlcjQzMDgwNDc4","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":566,"digest":"sha256:02925cf61e61bae8425a3c4efdf54397ed59481b8401673fa81a24663df9e473","download_count":4,"created_at":"2026-12-30T14:06:24Z","updated_at":"2026-12-30T14:06:24Z"}],"body":"### Bug Fixes\n\n* code examples in `@aws-cdk/cfn-property-mixins` and `@aws-cdk/mixins-preview` are missing translations ([#40307](https://github.com/aws/aws-cdk/issues/40307)) ([b491c70](https://github.com/aws/aws-cdk/commit/b491c70a587551730d2d9e0030227475f83ea1ed))\n---\n## Alpha modules (2.280.1-alpha.0)\n### Bug Fixes\n\n* **mixins-preview:** code examples are missing translations ([#40307](https://github.com/aws/aws-cdk/issues/40307)) ([b491c70](https://github.com/aws/aws-cdk/commit/b491c70a587551730d2d9e0030227475f83ea1ed))"}
