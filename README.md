@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,029 · **Forks**: 4,737 · **Open issues**: 16,808 · **Contributors**: 1,778
+- **Stars**: 13,029 · **Forks**: 4,736 · **Open issues**: 16,808 · **Contributors**: 1,778
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 158 | 134 | 9 | 39 | 179 |
-| last60d | 2026-11-02 | 6 | 262 | 228 | 25 | 107 | 327 |
-| 90d | 2026-10-03 | 9 | 366 | 303 | 49 | 148 | 443 |
-| last180d | 2026-07-05 | 22 | 642 | 410 | 150 | 227 | 801 |
-| 360d | 2026-01-06 | 56 | 1364 | 539 | 338 | 369 | 1634 |
-| last720d | 2025-01-11 | 100 | 3131 | 591 | 1010 | 733 | 3745 |
+| 30d | 2026-12-03 | 3 | 157 | 135 | 8 | 37 | 179 |
+| last60d | 2026-11-03 | 6 | 258 | 233 | 24 | 107 | 327 |
+| 90d | 2026-10-04 | 9 | 365 | 304 | 49 | 148 | 443 |
+| last180d | 2026-07-06 | 22 | 641 | 412 | 148 | 227 | 801 |
+| 360d | 2026-01-07 | 56 | 1358 | 541 | 336 | 368 | 1634 |
+| last720d | 2025-01-12 | 100 | 3123 | 591 | 1010 | 733 | 3743 |
 
 ## Release assets
 
@@ -71,6 +71,14 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [aws-cdk-2.280.1.zip](https://github.com/aws/aws-cdk/releases/download/v2.280.1/aws-cdk-2.280.1.zip) | 1.5 GiB | `other` |
 | [aws-cdk-2.280.1.zip.sig](https://github.com/aws/aws-cdk/releases/download/v2.280.1/aws-cdk-2.280.1.zip.sig) | 566 B | `other` |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/aws-cdk). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.1153.0` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +89,4 @@ Install metadata for aws-cdk lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:47:01Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:04:25Z._
